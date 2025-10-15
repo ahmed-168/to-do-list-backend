@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: To-Do_List_App
+
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: Rasen@168
+    url: jdbc:postgresql://localhost:5432/to_do_list
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+
+server:
+  port: 8085
